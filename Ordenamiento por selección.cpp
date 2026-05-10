@@ -1,5 +1,5 @@
 #include <iostream>
-using namespace std;    // Utiliza el espacio de nombres estándar para evitar escribir "std::" antes de cada uso de elementos de la biblioteca estándar
+using namespace std;    // Utiliza el espacio de nombres estándar para evitar escribir "std::" antes de cada uso de elementos de la biblioteca.
 
 void selectionSort(int arr[], int n) {   // Función para ordenar un arreglo usando el algoritmo de selección
 	for (int i = 0; i < n - 1; i++) {     // Recorre el arreglo desde el primer elemento hasta el penúltimo
